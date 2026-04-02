@@ -1,0 +1,1580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zacks Electronics Zimbabwe – Your Leading ICT Distributor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --navy:#0d1b3e;
+  --navy2:#152552;
+  --red:#d42b2b;
+  --red2:#b51f1f;
+  --white:#ffffff;
+  --gray-50:#f8f9fc;
+  --gray-100:#f0f2f7;
+  --gray-200:#e2e6f0;
+  --gray-300:#c8cedf;
+  --gray-400:#9ba3bb;
+  --gray-500:#6b7494;
+  --gray-700:#374060;
+  --gray-900:#0d1224;
+  --gold:#f5a623;
+  --green:#25d366;
+  --font:'Outfit',sans-serif;
+  --serif:'Playfair Display',serif;
+}
+html{scroll-behavior:smooth;font-size:16px}
+body{font-family:var(--font);color:var(--gray-900);background:var(--white);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+img{display:block;max-width:100%}
+ul{list-style:none}
+button{cursor:pointer;border:none;background:none;font-family:inherit}
+
+/* ── PAGES ── */
+.page{display:none;min-height:100vh}
+.page.active{display:block}
+
+/* ── NAV ── */
+.nav{
+  position:fixed;top:0;left:0;right:0;z-index:1000;
+  background:rgba(13,27,62,0.97);
+  backdrop-filter:blur(20px);
+  border-bottom:1px solid rgba(255,255,255,0.08);
+  transition:all 0.3s;
+}
+.nav.scrolled{box-shadow:0 4px 30px rgba(0,0,0,0.3)}
+.nav-inner{
+  max-width:1400px;margin:0 auto;
+  display:flex;align-items:center;
+  padding:0 40px;height:68px;gap:32px;
+}
+.nav-logo{display:flex;align-items:center;gap:10px;flex-shrink:0;cursor:pointer}
+.nav-logo img{height:44px;width:auto;object-fit:contain}
+.nav-logo-text{display:flex;flex-direction:column}
+.nav-logo-name{font-size:17px;font-weight:800;color:var(--white);letter-spacing:-0.3px;line-height:1}
+.nav-logo-sub{font-size:9px;font-weight:600;color:rgba(255,255,255,0.4);letter-spacing:2px;text-transform:uppercase;margin-top:2px}
+.nav-links{display:flex;align-items:center;gap:2px;flex:1;justify-content:center}
+.nav-links a{
+  padding:7px 16px;font-size:14px;font-weight:500;
+  color:rgba(255,255,255,0.7);border-radius:8px;
+  transition:all 0.2s;white-space:nowrap;
+}
+.nav-links a:hover,.nav-links a.active{color:var(--white);background:rgba(255,255,255,0.1)}
+.nav-actions{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.nav-search-btn{
+  width:36px;height:36px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  border:1px solid rgba(255,255,255,0.15);color:rgba(255,255,255,0.6);
+  transition:all 0.2s;
+}
+.nav-search-btn:hover{border-color:rgba(255,255,255,0.4);color:var(--white)}
+.nav-cart-btn{
+  display:flex;align-items:center;gap:8px;
+  padding:8px 18px;border-radius:24px;
+  background:var(--red);color:var(--white);
+  font-size:14px;font-weight:600;transition:all 0.2s;
+}
+.nav-cart-btn:hover{background:var(--red2)}
+.cart-badge{
+  background:var(--white);color:var(--red);
+  font-size:11px;font-weight:800;
+  width:20px;height:20px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+}
+.nav-mobile-btn{
+  display:none;width:36px;height:36px;border-radius:8px;
+  border:1px solid rgba(255,255,255,0.15);
+  flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:10px;
+}
+.nav-mobile-btn span{display:block;width:16px;height:2px;background:rgba(255,255,255,0.8);border-radius:2px}
+
+/* ── HERO ── */
+.hero{
+  min-height:100vh;padding-top:68px;
+  background:var(--navy);
+  position:relative;overflow:hidden;
+  display:flex;align-items:center;
+}
+.hero-bg-pattern{
+  position:absolute;inset:0;
+  background:radial-gradient(ellipse at 70% 50%,rgba(212,43,43,0.12) 0%,transparent 60%),
+             radial-gradient(ellipse at 20% 80%,rgba(255,255,255,0.03) 0%,transparent 50%);
+}
+.hero-grid-lines{
+  position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,0.025) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,0.025) 1px,transparent 1px);
+  background-size:60px 60px;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  max-width:1400px;margin:0 auto;
+  display:grid;grid-template-columns:1fr 1fr;
+  align-items:center;gap:60px;
+  padding:80px 40px;width:100%;
+}
+.hero-content{animation:fadeUp 0.7s ease both}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(212,43,43,0.15);color:#ff8080;
+  border:1px solid rgba(212,43,43,0.3);
+  padding:6px 16px;border-radius:24px;
+  font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;
+  margin-bottom:28px;
+}
+.hero-eyebrow::before{content:'';width:6px;height:6px;background:var(--red);border-radius:50%}
+.hero-title{
+  font-family:var(--serif);
+  font-size:clamp(36px,4.5vw,60px);
+  line-height:1.08;color:var(--white);
+  margin-bottom:20px;letter-spacing:-1px;
+}
+.hero-title .accent{color:var(--red);font-style:italic}
+.hero-subtitle{
+  font-size:16px;color:rgba(255,255,255,0.5);
+  line-height:1.7;max-width:460px;margin-bottom:40px;
+}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:48px}
+.btn-primary{
+  padding:13px 30px;background:var(--red);color:var(--white);
+  border-radius:10px;font-size:15px;font-weight:700;
+  transition:all 0.25s;display:inline-flex;align-items:center;gap:8px;
+}
+.btn-primary:hover{background:var(--red2);transform:translateY(-2px);box-shadow:0 8px 24px rgba(212,43,43,0.4)}
+.btn-outline{
+  padding:13px 30px;background:transparent;color:var(--white);
+  border-radius:10px;font-size:15px;font-weight:600;
+  border:1.5px solid rgba(255,255,255,0.2);
+  transition:all 0.25s;display:inline-flex;align-items:center;gap:8px;
+}
+.btn-outline:hover{border-color:rgba(255,255,255,0.5);background:rgba(255,255,255,0.05)}
+.hero-stats{display:flex;gap:32px;padding-top:32px;border-top:1px solid rgba(255,255,255,0.08)}
+.hero-stat-num{font-size:26px;font-weight:800;color:var(--white);line-height:1}
+.hero-stat-label{font-size:12px;color:rgba(255,255,255,0.4);margin-top:4px}
+.hero-visual{position:relative;animation:fadeUp 0.7s 0.15s ease both}
+.hero-img-main{
+  border-radius:20px;overflow:hidden;
+  aspect-ratio:5/4;
+  background:rgba(255,255,255,0.04);
+  border:1px solid rgba(255,255,255,0.08);
+  display:flex;align-items:center;justify-content:center;
+}
+.hero-img-main img{width:100%;height:100%;object-fit:cover}
+.hero-badge-float{
+  position:absolute;bottom:20px;left:-20px;
+  background:var(--white);border-radius:14px;
+  padding:14px 18px;
+  box-shadow:0 16px 48px rgba(0,0,0,0.25);
+  display:flex;align-items:center;gap:12px;
+  animation:float 3s ease-in-out infinite;z-index:2;
+}
+.hero-badge-float-icon{width:36px;height:36px;background:#fff3f3;border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.hero-badge-float-title{font-size:13px;font-weight:800;color:var(--navy)}
+.hero-badge-float-sub{font-size:11px;color:var(--gray-400)}
+.hero-price-float{
+  position:absolute;top:20px;right:-20px;
+  background:var(--red);border-radius:14px;
+  padding:14px 20px;
+  box-shadow:0 16px 48px rgba(212,43,43,0.35);
+  animation:float 3s 1.5s ease-in-out infinite;z-index:2;
+}
+.hero-price-label{font-size:10px;color:rgba(255,255,255,0.6);text-transform:uppercase;letter-spacing:1px;margin-bottom:2px}
+.hero-price-val{font-size:22px;font-weight:800;color:var(--white)}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+
+/* ── TICKER ── */
+.ticker-wrap{background:var(--red);overflow:hidden;padding:10px 0}
+.ticker-track{display:flex;animation:ticker 28s linear infinite;width:max-content}
+.ticker-item{
+  display:flex;align-items:center;gap:8px;padding:0 40px;
+  font-size:12px;font-weight:700;color:rgba(255,255,255,0.9);
+  white-space:nowrap;letter-spacing:0.5px;
+}
+.ticker-item::before{content:'✦';font-size:8px;opacity:0.6}
+@keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ── BRANCH STRIP ── */
+.branch-strip{background:var(--navy2);padding:16px 40px}
+.branch-strip-inner{max-width:1400px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.branch-item{display:flex;align-items:center;gap:10px;color:rgba(255,255,255,0.7);font-size:13px}
+.branch-item svg{width:16px;height:16px;stroke:var(--red);fill:none;flex-shrink:0}
+.branch-item strong{color:var(--white)}
+.branch-divider{width:1px;height:24px;background:rgba(255,255,255,0.1)}
+
+/* ── SECTION ── */
+.section{padding:90px 40px;max-width:1400px;margin:0 auto}
+.section-tag{font-size:11px;font-weight:800;letter-spacing:2.5px;text-transform:uppercase;color:var(--red);margin-bottom:14px}
+.section-title{font-family:var(--serif);font-size:clamp(26px,3.5vw,42px);color:var(--navy);line-height:1.15;letter-spacing:-0.5px;margin-bottom:14px}
+.section-sub{font-size:15px;color:var(--gray-500);max-width:500px;line-height:1.7}
+.section-header{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:52px;gap:20px}
+.see-all{
+  padding:9px 22px;border-radius:10px;
+  border:1.5px solid var(--gray-200);
+  font-size:13px;font-weight:700;color:var(--gray-700);
+  transition:all 0.2s;white-space:nowrap;flex-shrink:0;
+}
+.see-all:hover{border-color:var(--red);color:var(--red)}
+
+/* ── CAT PILLS ── */
+.cat-pills{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:44px}
+.cat-pill{
+  padding:9px 20px;border-radius:24px;
+  border:1.5px solid var(--gray-200);
+  font-size:13px;font-weight:600;color:var(--gray-500);
+  cursor:pointer;transition:all 0.2s;background:white;
+}
+.cat-pill.active,.cat-pill:hover{background:var(--navy);color:white;border-color:var(--navy)}
+
+/* ── PRODUCT GRID ── */
+.products-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.product-card{
+  background:white;border-radius:16px;overflow:hidden;
+  border:1.5px solid var(--gray-100);
+  cursor:pointer;transition:all 0.3s;
+  display:flex;flex-direction:column;
+}
+.product-card:hover{transform:translateY(-5px);box-shadow:0 20px 50px rgba(13,27,62,0.1);border-color:var(--gray-200)}
+.product-card-img{
+  aspect-ratio:1/1;background:var(--gray-50);
+  overflow:hidden;position:relative;
+}
+.product-card-img img{
+  width:100%;height:100%;object-fit:contain;
+  padding:20px;transition:transform 0.4s ease;
+}
+.product-card:hover .product-card-img img{transform:scale(1.06)}
+.product-card-badge{
+  position:absolute;top:10px;left:10px;
+  background:var(--red);color:white;
+  font-size:10px;font-weight:800;padding:4px 10px;border-radius:6px;letter-spacing:0.5px;
+}
+.product-card-body{padding:18px;flex:1;display:flex;flex-direction:column}
+.product-card-cat{font-size:10px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--red);margin-bottom:6px}
+.product-card-name{font-size:14px;font-weight:700;color:var(--navy);line-height:1.4;margin-bottom:6px;flex:1}
+.product-card-stars{color:var(--gold);font-size:11px;margin-bottom:10px}
+.product-card-pricing{display:flex;align-items:baseline;gap:8px;margin-bottom:14px}
+.product-card-price{font-size:20px;font-weight:800;color:var(--navy)}
+.product-card-old{font-size:12px;color:var(--gray-400);text-decoration:line-through}
+.product-card-actions{display:flex;gap:8px}
+.btn-add-cart{
+  flex:1;padding:9px;background:var(--navy);color:white;
+  border-radius:9px;font-size:12px;font-weight:700;
+  transition:all 0.2s;
+}
+.btn-add-cart:hover{background:var(--red)}
+.btn-wa-quick{
+  width:38px;height:38px;background:var(--green);color:white;
+  border-radius:9px;display:flex;align-items:center;justify-content:center;
+  flex-shrink:0;transition:all 0.2s;
+}
+.btn-wa-quick:hover{background:#1ab954}
+.btn-wa-quick svg{width:16px;height:16px;fill:white}
+
+/* ── DARK FEATURE BAND ── */
+.feature-band{background:var(--navy);padding:80px 40px}
+.feature-band-inner{
+  max-width:1400px;margin:0 auto;
+  display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;
+}
+.feature-band-img{border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,0.08)}
+.feature-band-img img{width:100%;height:380px;object-fit:cover}
+.feature-band .section-tag{color:#ff8080}
+.feature-band .section-title{color:white}
+.feature-band .section-sub{color:rgba(255,255,255,0.45)}
+.spec-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:28px 0}
+.spec-item{background:rgba(255,255,255,0.05);border-radius:10px;padding:14px}
+.spec-label{font-size:10px;color:rgba(255,255,255,0.35);margin-bottom:3px;text-transform:uppercase;letter-spacing:1px}
+.spec-value{font-size:15px;font-weight:700;color:white}
+.feature-price{font-size:40px;font-weight:800;color:white;margin-bottom:24px}
+.feature-price span{font-size:16px;color:rgba(255,255,255,0.35);margin-left:8px;text-decoration:line-through;font-weight:400}
+
+/* ── WHY US ── */
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.why-card{
+  padding:32px 24px;border-radius:16px;
+  border:1.5px solid var(--gray-100);
+  transition:all 0.3s;
+}
+.why-card:hover{border-color:var(--red);box-shadow:0 8px 28px rgba(212,43,43,0.07)}
+.why-icon{
+  width:48px;height:48px;border-radius:12px;
+  background:#fff1f1;
+  display:flex;align-items:center;justify-content:center;margin-bottom:18px;
+}
+.why-icon svg{width:22px;height:22px;stroke:var(--red);fill:none;stroke-width:2}
+.why-title{font-size:15px;font-weight:800;color:var(--navy);margin-bottom:8px}
+.why-desc{font-size:13px;color:var(--gray-500);line-height:1.6}
+
+/* ── SHOWCASE ── */
+.showcase-strip{
+  display:grid;grid-template-columns:1fr 1fr;
+  border-radius:20px;overflow:hidden;margin-bottom:20px;cursor:pointer;
+}
+.showcase-strip.flip{direction:rtl}
+.showcase-strip.flip>*{direction:ltr}
+.showcase-img{overflow:hidden;aspect-ratio:16/10}
+.showcase-img img{width:100%;height:100%;object-fit:cover;transition:transform 0.5s ease}
+.showcase-strip:hover .showcase-img img{transform:scale(1.04)}
+.showcase-content{
+  padding:52px;background:var(--gray-50);
+  display:flex;flex-direction:column;justify-content:center;
+}
+.showcase-content h3{font-family:var(--serif);font-size:28px;color:var(--navy);margin-bottom:14px;line-height:1.2}
+.showcase-content p{font-size:14px;color:var(--gray-500);line-height:1.7;margin-bottom:24px}
+
+/* ── TESTIMONIALS ── */
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.testi-card{
+  padding:28px;border-radius:16px;
+  background:var(--gray-50);border:1.5px solid var(--gray-100);
+}
+.testi-stars{color:var(--gold);font-size:13px;margin-bottom:14px}
+.testi-text{font-size:14px;color:var(--gray-700);line-height:1.7;margin-bottom:18px;font-style:italic}
+.testi-author{display:flex;align-items:center;gap:10px}
+.testi-av{
+  width:38px;height:38px;border-radius:50%;
+  background:#fff1f1;color:var(--red);
+  font-weight:800;font-size:13px;
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;
+}
+.testi-name{font-size:13px;font-weight:800;color:var(--navy)}
+.testi-loc{font-size:11px;color:var(--gray-400)}
+
+/* ── BRANDS ── */
+.brands-row{
+  display:flex;align-items:center;justify-content:space-between;
+  flex-wrap:wrap;gap:24px;padding:36px 0;
+  border-top:1px solid var(--gray-200);border-bottom:1px solid var(--gray-200);
+}
+.brand-name{font-size:18px;font-weight:900;color:var(--gray-300);letter-spacing:-0.5px;transition:color 0.2s;cursor:default}
+.brand-name:hover{color:var(--navy)}
+
+/* ── PROMO CTA ── */
+.promo-section{background:var(--red);padding:72px 40px;text-align:center}
+.promo-section h2{font-family:var(--serif);font-size:clamp(28px,4vw,44px);color:white;margin-bottom:14px}
+.promo-section p{font-size:16px;color:rgba(255,255,255,0.75);max-width:500px;margin:0 auto 32px;line-height:1.7}
+.btn-white{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:13px 32px;background:white;color:var(--red);
+  border-radius:10px;font-size:15px;font-weight:800;
+  transition:all 0.25s;
+}
+.btn-white:hover{transform:translateY(-2px);box-shadow:0 10px 32px rgba(0,0,0,0.2)}
+
+/* ── SERVICES PAGE ── */
+.page-hero{
+  padding:120px 40px 72px;
+  background:var(--navy);text-align:center;
+}
+.page-hero .section-tag{text-align:center}
+.page-hero h1{font-family:var(--serif);font-size:clamp(30px,5vw,52px);color:white;margin-bottom:16px;line-height:1.1}
+.page-hero p{font-size:16px;color:rgba(255,255,255,0.45);max-width:520px;margin:0 auto}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.service-card{
+  padding:36px 28px;border-radius:16px;
+  border:1.5px solid var(--gray-100);
+  cursor:pointer;transition:all 0.3s;
+}
+.service-card:hover{border-color:var(--red);box-shadow:0 10px 36px rgba(212,43,43,0.09);transform:translateY(-3px)}
+.service-icon{
+  width:54px;height:54px;border-radius:14px;
+  background:#fff1f1;margin-bottom:22px;
+  display:flex;align-items:center;justify-content:center;
+}
+.service-icon svg{width:26px;height:26px;stroke:var(--red);fill:none;stroke-width:2}
+.service-title{font-size:17px;font-weight:800;color:var(--navy);margin-bottom:8px}
+.service-desc{font-size:13px;color:var(--gray-500);line-height:1.65;margin-bottom:18px}
+.service-cta{font-size:13px;font-weight:700;color:var(--red);display:flex;align-items:center;gap:5px}
+
+/* ── FAQ ── */
+.faq-wrap{max-width:740px;margin:0 auto}
+.faq-item{border-bottom:1px solid var(--gray-200)}
+.faq-q{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:22px 0;cursor:pointer;
+  font-size:15px;font-weight:700;color:var(--navy);gap:16px;
+}
+.faq-q:hover{color:var(--red)}
+.faq-icon{
+  width:30px;height:30px;border-radius:50%;
+  border:1.5px solid var(--gray-300);
+  display:flex;align-items:center;justify-content:center;
+  flex-shrink:0;font-size:18px;color:var(--gray-400);
+  transition:all 0.3s;
+}
+.faq-item.open .faq-icon{background:var(--red);border-color:var(--red);color:white;transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height 0.4s ease}
+.faq-item.open .faq-a{max-height:250px}
+.faq-a-inner{padding-bottom:18px;font-size:14px;color:var(--gray-500);line-height:1.7}
+
+/* ── ABOUT PAGE ── */
+.about-hero-img{border-radius:0;max-width:900px;margin:40px auto 0;overflow:hidden;border-radius:16px 16px 0 0}
+.about-hero-img img{width:100%;height:420px;object-fit:cover}
+.about-values{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.about-val{padding:36px;border-radius:16px;background:var(--gray-50);border:1.5px solid var(--gray-100)}
+.about-num{font-family:var(--serif);font-size:48px;color:var(--gray-200);margin-bottom:14px}
+.about-val-title{font-size:17px;font-weight:800;color:var(--navy);margin-bottom:8px}
+.about-val-desc{font-size:13px;color:var(--gray-500);line-height:1.7}
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.team-card{border-radius:16px;overflow:hidden;border:1.5px solid var(--gray-100)}
+.team-img{height:240px;background:var(--gray-100);overflow:hidden}
+.team-img img{width:100%;height:100%;object-fit:cover}
+.team-body{padding:22px}
+.team-name{font-size:16px;font-weight:800;color:var(--navy);margin-bottom:3px}
+.team-role{font-size:12px;color:var(--red);font-weight:700;margin-bottom:8px;text-transform:uppercase;letter-spacing:0.5px}
+.team-bio{font-size:13px;color:var(--gray-500);line-height:1.6}
+
+/* ── CONTACT PAGE ── */
+.contact-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:52px;align-items:start}
+.contact-card{background:var(--navy);border-radius:20px;padding:36px;color:white}
+.contact-card h3{font-family:var(--serif);font-size:26px;margin-bottom:8px}
+.contact-card p{font-size:13px;color:rgba(255,255,255,0.4);margin-bottom:32px}
+.contact-row{display:flex;gap:14px;margin-bottom:24px}
+.contact-row-icon{
+  width:42px;height:42px;border-radius:11px;
+  background:rgba(255,255,255,0.07);
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;
+}
+.contact-row-icon svg{width:18px;height:18px;stroke:var(--red);fill:none;stroke-width:2}
+.contact-row-label{font-size:10px;color:rgba(255,255,255,0.3);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:3px}
+.contact-row-val{font-size:14px;font-weight:600;color:white}
+.contact-row-val a{color:rgba(255,255,255,0.65);font-size:13px}
+.contact-form-wrap{background:white;border-radius:20px;padding:36px;border:1.5px solid var(--gray-100)}
+.contact-form-wrap h3{font-size:20px;font-weight:800;color:var(--navy);margin-bottom:6px}
+.contact-form-wrap>p{font-size:13px;color:var(--gray-400);margin-bottom:24px}
+.form-row-2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form-group{margin-bottom:14px}
+.form-label{display:block;font-size:12px;font-weight:700;color:var(--gray-700);margin-bottom:6px;text-transform:uppercase;letter-spacing:0.5px}
+.form-input{
+  width:100%;padding:11px 14px;border-radius:9px;
+  border:1.5px solid var(--gray-200);font-size:14px;
+  font-family:var(--font);outline:none;transition:border-color 0.2s;
+}
+.form-input:focus{border-color:var(--red)}
+textarea.form-input{resize:vertical;min-height:110px}
+.btn-submit{
+  width:100%;padding:13px;background:var(--red);color:white;
+  border-radius:10px;font-size:15px;font-weight:800;
+  transition:all 0.2s;
+}
+.btn-submit:hover{background:var(--red2)}
+
+/* ── MODAL ── */
+.modal-overlay{
+  position:fixed;inset:0;background:rgba(0,0,0,0.75);
+  z-index:2000;display:none;align-items:center;justify-content:center;
+  padding:20px;backdrop-filter:blur(10px);
+}
+.modal-overlay.open{display:flex}
+.modal-box{
+  background:white;border-radius:24px;
+  max-width:860px;width:100%;max-height:90vh;overflow-y:auto;
+  animation:mIn 0.3s cubic-bezier(.34,1.56,.64,1) both;position:relative;
+}
+@keyframes mIn{from{opacity:0;transform:scale(0.88) translateY(20px)}to{opacity:1;transform:scale(1) translateY(0)}}
+.modal-close{
+  position:absolute;top:14px;right:14px;
+  width:38px;height:38px;border-radius:50%;
+  background:var(--gray-100);color:var(--gray-500);
+  font-size:18px;display:flex;align-items:center;justify-content:center;
+  z-index:10;transition:all 0.2s;
+}
+.modal-close:hover{background:var(--gray-200);color:var(--navy)}
+.modal-grid{display:grid;grid-template-columns:1fr 1fr;min-height:480px}
+.modal-img{
+  background:var(--gray-50);border-radius:24px 0 0 24px;
+  display:flex;align-items:center;justify-content:center;padding:36px;
+}
+.modal-img img{width:100%;max-height:300px;object-fit:contain}
+.modal-body{padding:40px 36px;display:flex;flex-direction:column}
+.modal-cat{font-size:10px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--red);margin-bottom:10px}
+.modal-name{font-family:var(--serif);font-size:26px;color:var(--navy);margin-bottom:8px;line-height:1.2}
+.modal-stars{color:var(--gold);font-size:12px;margin-bottom:16px}
+.modal-price-old{font-size:13px;color:var(--gray-400);text-decoration:line-through;margin-bottom:4px}
+.modal-price{font-size:34px;font-weight:900;color:var(--navy);margin-bottom:14px}
+.modal-desc{font-size:13px;color:var(--gray-500);line-height:1.7;margin-bottom:16px}
+.modal-specs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:24px}
+.modal-spec{background:var(--gray-50);border-radius:8px;padding:10px 12px}
+.modal-spec-label{font-size:10px;color:var(--gray-400);margin-bottom:2px}
+.modal-spec-val{font-size:12px;font-weight:800;color:var(--navy)}
+.modal-actions{display:flex;flex-direction:column;gap:8px;margin-top:auto}
+.btn-modal-buy{
+  padding:13px;background:var(--navy);color:white;
+  border-radius:10px;font-size:14px;font-weight:800;text-align:center;transition:all 0.2s;
+}
+.btn-modal-buy:hover{background:var(--red)}
+.btn-modal-wa{
+  padding:13px;background:var(--green);color:white;
+  border-radius:10px;font-size:14px;font-weight:800;
+  display:flex;align-items:center;justify-content:center;gap:8px;transition:all 0.2s;
+}
+.btn-modal-wa:hover{background:#1ab954}
+
+/* ── CART DRAWER ── */
+.cart-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.5);z-index:1500;display:none}
+.cart-overlay.open{display:block}
+.cart-drawer{
+  position:fixed;top:0;right:-500px;width:100%;max-width:460px;
+  height:100%;background:white;z-index:1501;
+  transition:right 0.4s cubic-bezier(.4,0,.2,1);
+  display:flex;flex-direction:column;
+}
+.cart-drawer.open{right:0}
+.cart-head{
+  padding:22px 26px;border-bottom:1px solid var(--gray-100);
+  display:flex;align-items:center;justify-content:space-between;
+  background:var(--navy);
+}
+.cart-head-title{font-size:18px;font-weight:800;color:white}
+.cart-head-close{
+  width:34px;height:34px;border-radius:50%;
+  background:rgba(255,255,255,0.1);color:rgba(255,255,255,0.7);
+  font-size:17px;display:flex;align-items:center;justify-content:center;transition:all 0.2s;
+}
+.cart-head-close:hover{background:rgba(255,255,255,0.2);color:white}
+.cart-body{flex:1;overflow-y:auto;padding:18px 26px}
+.cart-empty{text-align:center;padding:60px 0;color:var(--gray-400)}
+.cart-empty svg{width:56px;height:56px;stroke:var(--gray-200);fill:none;margin:0 auto 14px}
+.cart-item{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--gray-100)}
+.cart-item-img{width:68px;height:68px;border-radius:10px;background:var(--gray-50);overflow:hidden;flex-shrink:0}
+.cart-item-img img{width:100%;height:100%;object-fit:contain;padding:6px}
+.cart-item-name{font-size:13px;font-weight:700;color:var(--navy);margin-bottom:4px;line-height:1.3}
+.cart-item-price{font-size:15px;font-weight:900;color:var(--navy);margin-bottom:8px}
+.cart-item-qty{display:flex;align-items:center;gap:8px}
+.qty-btn{
+  width:26px;height:26px;border-radius:7px;
+  border:1.5px solid var(--gray-200);font-size:15px;font-weight:700;
+  display:flex;align-items:center;justify-content:center;transition:all 0.2s;
+}
+.qty-btn:hover{border-color:var(--red);color:var(--red)}
+.qty-val{font-size:14px;font-weight:800;min-width:26px;text-align:center}
+.remove-btn{font-size:11px;font-weight:700;color:#dc2626;margin-left:8px;background:none;border:none;cursor:pointer}
+.cart-foot{padding:18px 26px;border-top:2px solid var(--gray-100)}
+.cart-total{display:flex;justify-content:space-between;font-size:17px;font-weight:900;color:var(--navy);margin-bottom:14px}
+.btn-wa-order{
+  width:100%;padding:14px;background:var(--green);color:white;
+  border-radius:12px;font-size:15px;font-weight:800;
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  transition:all 0.2s;margin-bottom:8px;
+}
+.btn-wa-order:hover{background:#1ab954}
+.btn-cont{
+  width:100%;padding:11px;background:var(--gray-50);color:var(--gray-700);
+  border-radius:12px;font-size:13px;font-weight:700;border:1.5px solid var(--gray-200);
+  transition:all 0.2s;
+}
+.btn-cont:hover{background:var(--gray-100)}
+
+/* ── SEARCH ── */
+.search-overlay{
+  position:fixed;inset:0;background:rgba(255,255,255,0.98);
+  z-index:2000;display:none;flex-direction:column;
+  padding:80px 40px 40px;
+}
+.search-overlay.open{display:flex}
+.search-inner{max-width:700px;margin:0 auto;width:100%}
+.search-bar{
+  display:flex;align-items:center;gap:12px;
+  border-bottom:2.5px solid var(--navy);padding-bottom:14px;margin-bottom:36px;
+}
+.search-bar svg{width:22px;height:22px;stroke:var(--gray-400);fill:none;flex-shrink:0}
+.search-field{
+  flex:1;font-size:22px;font-weight:700;border:none;outline:none;
+  background:none;color:var(--navy);font-family:var(--font);
+}
+.search-field::placeholder{color:var(--gray-300)}
+.search-esc{font-size:13px;font-weight:600;color:var(--gray-400);cursor:pointer;white-space:nowrap}
+.search-res{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.search-res-item{
+  display:flex;gap:10px;padding:12px;border-radius:12px;
+  cursor:pointer;transition:background 0.2s;border:1.5px solid transparent;
+}
+.search-res-item:hover{background:var(--gray-50);border-color:var(--gray-200)}
+.search-res-img{width:52px;height:52px;border-radius:9px;background:var(--gray-100);overflow:hidden;flex-shrink:0}
+.search-res-img img{width:100%;height:100%;object-fit:contain;padding:5px}
+.search-res-name{font-size:12px;font-weight:800;color:var(--navy)}
+.search-res-cat{font-size:11px;color:var(--gray-400);margin-top:2px}
+.search-res-price{font-size:14px;font-weight:900;color:var(--red);margin-top:3px}
+.search-none{font-size:15px;color:var(--gray-400);text-align:center;padding:40px;grid-column:1/-1}
+
+/* ── MOBILE MENU ── */
+.mob-menu{
+  position:fixed;inset:0;background:var(--navy);z-index:1800;
+  display:none;flex-direction:column;padding:80px 28px 28px;overflow-y:auto;
+}
+.mob-menu.open{display:flex}
+.mob-close{
+  position:absolute;top:16px;right:16px;
+  width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,0.1);
+  font-size:18px;display:flex;align-items:center;justify-content:center;color:white;
+}
+.mob-link{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:16px 0;border-bottom:1px solid rgba(255,255,255,0.07);
+  font-size:18px;font-weight:700;color:rgba(255,255,255,0.8);cursor:pointer;
+}
+.mob-link:hover{color:white}
+
+/* ── FOOTER ── */
+.footer{background:var(--gray-900);padding:72px 40px 36px}
+.footer-inner{max-width:1400px;margin:0 auto}
+.footer-top{
+  display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr;
+  gap:52px;padding-bottom:52px;
+  border-bottom:1px solid rgba(255,255,255,0.06);margin-bottom:36px;
+}
+.footer-logo{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.footer-logo img{height:38px;width:auto;object-fit:contain}
+.footer-logo-name{font-size:16px;font-weight:800;color:white}
+.footer-desc{font-size:13px;color:rgba(255,255,255,0.28);line-height:1.7;max-width:260px;margin-bottom:22px}
+.footer-social{display:flex;gap:8px}
+.footer-social-btn{
+  width:34px;height:34px;border-radius:9px;
+  background:rgba(255,255,255,0.05);color:rgba(255,255,255,0.35);
+  display:flex;align-items:center;justify-content:center;
+  font-size:12px;font-weight:800;transition:all 0.2s;
+}
+.footer-social-btn:hover{background:var(--red);color:white}
+.footer-col-title{font-size:12px;font-weight:800;color:white;letter-spacing:1px;text-transform:uppercase;margin-bottom:18px}
+.footer-col a,.footer-col span{
+  display:block;font-size:13px;color:rgba(255,255,255,0.33);
+  margin-bottom:9px;cursor:pointer;transition:color 0.2s;
+}
+.footer-col a:hover,.footer-col span:hover{color:white}
+.footer-bottom{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px}
+.footer-copy{font-size:12px;color:rgba(255,255,255,0.2)}
+.footer-legal{display:flex;gap:18px}
+.footer-legal span{font-size:12px;color:rgba(255,255,255,0.2);cursor:pointer;transition:color 0.2s}
+.footer-legal span:hover{color:rgba(255,255,255,0.5)}
+
+/* ── WA FLOAT ── */
+.wa-float{position:fixed;bottom:28px;right:28px;z-index:900}
+.wa-float a{
+  display:flex;align-items:center;gap:9px;
+  background:var(--green);color:white;
+  border-radius:50px;padding:12px 20px;
+  font-size:13px;font-weight:800;
+  box-shadow:0 8px 28px rgba(37,211,102,0.4);
+  transition:all 0.25s;
+}
+.wa-float a:hover{transform:translateY(-3px);box-shadow:0 12px 36px rgba(37,211,102,0.5)}
+.wa-float svg{width:20px;height:20px;fill:white}
+
+/* ── TOAST ── */
+.toast{
+  position:fixed;bottom:90px;left:50%;
+  transform:translateX(-50%) translateY(16px);
+  background:var(--navy);color:white;
+  padding:11px 22px;border-radius:10px;
+  font-size:13px;font-weight:700;
+  z-index:3000;opacity:0;transition:all 0.3s;
+  pointer-events:none;white-space:nowrap;
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* ── RESPONSIVE ── */
+@media(max-width:1100px){.products-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:900px){
+  .products-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr;gap:40px;padding:60px 24px}
+  .hero-visual{display:none}
+  .feature-band-inner{grid-template-columns:1fr}
+  .showcase-strip{grid-template-columns:1fr}
+  .showcase-img{display:none}
+  .why-grid{grid-template-columns:repeat(2,1fr)}
+  .testi-grid{grid-template-columns:1fr 1fr}
+  .footer-top{grid-template-columns:1fr 1fr;gap:28px}
+  .nav-links,.nav-search-btn{display:none}
+  .nav-mobile-btn{display:flex}
+  .nav-inner{padding:0 20px;gap:10px}
+  .about-values{grid-template-columns:1fr 1fr}
+  .services-grid{grid-template-columns:1fr 1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .team-grid{grid-template-columns:1fr 1fr}
+  .modal-grid{grid-template-columns:1fr}
+  .modal-img{border-radius:24px 24px 0 0;padding:24px}
+  .branch-strip-inner{flex-direction:column;gap:12px}
+  .branch-divider{display:none}
+  .hero-title{font-size:clamp(24px,6vw,42px)}
+}
+@media(max-width:600px){
+  .products-grid{grid-template-columns:1fr 1fr;gap:12px}
+  .section{padding:52px 16px}
+  .why-grid{grid-template-columns:1fr 1fr}
+  .testi-grid{grid-template-columns:1fr}
+  .footer-top{grid-template-columns:1fr}
+  .about-values{grid-template-columns:1fr}
+  .services-grid{grid-template-columns:1fr}
+  .team-grid{grid-template-columns:1fr}
+  .form-row-2{grid-template-columns:1fr}
+  .feature-band{padding:52px 16px}
+  .promo-section{padding:52px 16px}
+  .cart-drawer{max-width:100%}
+  .hero-inner{padding:52px 16px}
+  .hero-title{font-size:26px}
+  .hero-subtitle{font-size:14px}
+  .section-title{font-size:22px}
+  .product-card-img{aspect-ratio:4/3}
+  .product-card-img img{padding:12px}
+  .product-card-body{padding:12px}
+  .product-card-name{font-size:12px}
+  .product-card-price{font-size:17px}
+  .btn-add-cart{font-size:11px;padding:8px}
+  .btn-wa-quick{width:34px;height:34px}
+  .cat-pill{padding:7px 14px;font-size:12px}
+  .section-header{flex-direction:column;align-items:flex-start;margin-bottom:24px}
+  .branch-strip{padding:14px 16px}
+  .search-res{grid-template-columns:1fr 1fr}
+  .wa-float a span{display:none}
+  .wa-float a{border-radius:50%;padding:14px;width:52px;height:52px;justify-content:center}
+}
+</style>
+</head>
+<body>
+
+<div class="toast" id="toast"></div>
+
+<!-- ── NAV ── -->
+<header class="nav" id="mainNav">
+  <div class="nav-inner">
+    <div class="nav-logo" onclick="showPage('home')">
+      <img src="zack.png" alt="Zacks Electronics" onerror="this.style.display='none'">
+      <div class="nav-logo-text">
+        <div class="nav-logo-name">Zacks Electronics</div>
+        <div class="nav-logo-sub">Zimbabwe</div>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="#" onclick="showPage('home',event)" id="nav-home" class="active">Home</a>
+      <a href="#" onclick="showPage('shop',event)" id="nav-shop">Shop</a>
+      <a href="#" onclick="showPage('services',event)" id="nav-services">Services</a>
+      <a href="#" onclick="showPage('about',event)" id="nav-about">About</a>
+      <a href="#" onclick="showPage('contact',event)" id="nav-contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="nav-search-btn" onclick="openSearch()">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      </button>
+      <button class="nav-cart-btn" onclick="openCart()">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        Cart <div class="cart-badge" id="cartBadge">0</div>
+      </button>
+      <button class="nav-mobile-btn" onclick="openMob()"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- ── MOBILE MENU ── -->
+<div class="mob-menu" id="mobMenu">
+  <button class="mob-close" onclick="closeMob()">✕</button>
+  <div class="mob-link" onclick="showPage('home');closeMob()">Home <span>→</span></div>
+  <div class="mob-link" onclick="showPage('shop');closeMob()">Shop <span>→</span></div>
+  <div class="mob-link" onclick="showPage('services');closeMob()">Services <span>→</span></div>
+  <div class="mob-link" onclick="showPage('about');closeMob()">About <span>→</span></div>
+  <div class="mob-link" onclick="showPage('contact');closeMob()">Contact <span>→</span></div>
+  <div style="margin-top:32px">
+    <a href="https://wa.me/263775828787" target="_blank" style="display:flex;align-items:center;gap:10px;padding:15px 20px;background:#25d366;color:white;border-radius:12px;font-size:15px;font-weight:800">
+      <svg width="20" height="20" fill="white" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.096.539 4.065 1.481 5.782L.057 23.5l5.859-1.537A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.91 0-3.697-.513-5.232-1.403l-.374-.222-3.878 1.017 1.034-3.784-.243-.389A9.954 9.954 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+      WhatsApp Us
+    </a>
+  </div>
+</div>
+
+<!-- ══════════════════ PAGE: HOME ══════════════════ -->
+<div class="page active" id="page-home">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg-pattern"></div>
+    <div class="hero-grid-lines"></div>
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-eyebrow">Zimbabwe's Leading ICT Distributor</div>
+        <h1 class="hero-title">
+          Premium Tech.<br><span class="accent">Unbeatable</span><br>Prices.
+        </h1>
+        <p class="hero-subtitle">
+          Laptops, desktops, phones, printers, accessories and so much more — all under one roof at Zacks Electronics. Two branches in Harare.
+        </p>
+        <div class="hero-ctas">
+          <button class="btn-primary" onclick="showPage('shop')">
+            Shop Now <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+          <button class="btn-outline" onclick="showPage('contact')">Get a Quote</button>
+        </div>
+        <div class="hero-stats">
+          <div><div class="hero-stat-num">11K+</div><div class="hero-stat-label">Followers & Customers</div></div>
+          <div><div class="hero-stat-num">2</div><div class="hero-stat-label">Harare Branches</div></div>
+          <div><div class="hero-stat-num">24/7</div><div class="hero-stat-label">WhatsApp Support</div></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-img-main">
+          <img src="bg.jpg" alt="Electronics" onerror="this.src='https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=700&q=85'">
+        </div>
+        <div class="hero-badge-float">
+          <div class="hero-badge-float-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--red)" stroke-width="2"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <div>
+            <div class="hero-badge-float-title">Genuine Products</div>
+            <div class="hero-badge-float-sub">Quality guaranteed</div>
+          </div>
+        </div>
+        <div class="hero-price-float">
+          <div class="hero-price-label">Earbuds from</div>
+          <div class="hero-price-val">$25</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker-wrap">
+    <div class="ticker-track">
+      <div class="ticker-item">JBL Tour Pro 3 — $350</div>
+      <div class="ticker-item">HP OmniBook 5 Flip Core i7 — $950</div>
+      <div class="ticker-item">Modio SM05 Smart Watch — $35</div>
+      <div class="ticker-item">JBL Tune Buds ANC — $90</div>
+      <div class="ticker-item">Oraimo 20000mAh Powerbank — $25</div>
+      <div class="ticker-item">WiWU Gimbal Air — $120</div>
+      <div class="ticker-item">Ugreen 90W Car Charger — $60</div>
+      <div class="ticker-item">Two Branches in Harare</div>
+      <div class="ticker-item">JBL Tour Pro 3 — $350</div>
+      <div class="ticker-item">HP OmniBook 5 Flip Core i7 — $950</div>
+      <div class="ticker-item">Modio SM05 Smart Watch — $35</div>
+      <div class="ticker-item">JBL Tune Buds ANC — $90</div>
+      <div class="ticker-item">Oraimo 20000mAh Powerbank — $25</div>
+      <div class="ticker-item">WiWU Gimbal Air — $120</div>
+      <div class="ticker-item">Ugreen 90W Car Charger — $60</div>
+      <div class="ticker-item">Two Branches in Harare</div>
+    </div>
+  </div>
+
+  <!-- BRANCH STRIP -->
+  <div class="branch-strip">
+    <div class="branch-strip-inner">
+      <div class="branch-item">
+        <svg viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a2 2 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" stroke-width="1.5"/></svg>
+        <div><strong>Branch 1:</strong> Shop No 2 Advanx Building, Cnr 1st &amp; G Silundika &nbsp;|&nbsp; +263 775 828 787</div>
+      </div>
+      <div class="branch-divider"></div>
+      <div class="branch-item">
+        <svg viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a2 2 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" stroke-width="1.5"/></svg>
+        <div><strong>Branch 2:</strong> Shop No 9 Kamfinsa Shopping Centre, Greendale &nbsp;|&nbsp; +263 778 200 090</div>
+      </div>
+      <div class="branch-divider"></div>
+      <div class="branch-item">
+        <svg viewBox="0 0 24 24"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        <div>Open <strong>08:00 – 18:00</strong> daily</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FEATURED PRODUCTS -->
+  <div class="section">
+    <div class="section-header">
+      <div>
+        <div class="section-tag">Hot Right Now</div>
+        <h2 class="section-title">Featured Products</h2>
+      </div>
+      <button class="see-all" onclick="showPage('shop')">View All →</button>
+    </div>
+    <div class="cat-pills" id="homePills">
+      <div class="cat-pill active" onclick="filterHome('all',this)">All</div>
+      <div class="cat-pill" onclick="filterHome('Laptops',this)">Laptops</div>
+      <div class="cat-pill" onclick="filterHome('Phones & Tablets',this)">Phones & Tablets</div>
+      <div class="cat-pill" onclick="filterHome('Audio',this)">Audio</div>
+      <div class="cat-pill" onclick="filterHome('Accessories',this)">Accessories</div>
+      <div class="cat-pill" onclick="filterHome('Wearables',this)">Wearables</div>
+    </div>
+    <div class="products-grid" id="homeGrid"></div>
+  </div>
+
+  <!-- FEATURE BAND: HP OMNIBOOK -->
+  <div class="feature-band">
+    <div class="feature-band-inner">
+      <div>
+        <div class="section-tag">Easter Special</div>
+        <h2 class="section-title">HP OmniBook 5 Flip 2-in-1</h2>
+        <p class="section-sub">Power, style, and versatility in one sleek machine. Flip it. Work it. Love it.</p>
+        <div class="spec-grid">
+          <div class="spec-item"><div class="spec-label">Processor</div><div class="spec-value">Intel Core i7 150U</div></div>
+          <div class="spec-item"><div class="spec-label">Memory</div><div class="spec-value">16GB LPDDR5</div></div>
+          <div class="spec-item"><div class="spec-label">Storage</div><div class="spec-value">512GB SSD</div></div>
+          <div class="spec-item"><div class="spec-label">Battery</div><div class="spec-value">Up to 15 hours</div></div>
+        </div>
+        <div class="feature-price">$950</div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <button class="btn-primary" onclick="openProductById(1)">View Details →</button>
+          <button onclick="addToCart(1)" style="padding:13px 28px;border:1.5px solid rgba(255,255,255,0.2);color:rgba(255,255,255,0.7);border-radius:10px;font-size:14px;font-weight:700;transition:all 0.2s" onmouseover="this.style.borderColor='white';this.style.color='white'" onmouseout="this.style.borderColor='rgba(255,255,255,0.2)';this.style.color='rgba(255,255,255,0.7)'">Add to Cart</button>
+        </div>
+      </div>
+      <div class="feature-band-img">
+        <img src="https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=700&q=85" alt="HP OmniBook">
+      </div>
+    </div>
+  </div>
+
+  <!-- SHOWCASE STRIPS -->
+  <div class="section">
+    <div class="section-header">
+      <div>
+        <div class="section-tag">Explore</div>
+        <h2 class="section-title">Everything Tech</h2>
+      </div>
+    </div>
+    <div class="showcase-strip" onclick="showPage('services')" style="margin-bottom:20px">
+      <div class="showcase-img"><img src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=800&q=80" alt="ICT"></div>
+      <div class="showcase-content">
+        <div class="section-tag">ICT Services</div>
+        <h3>Full ICT Solutions for Business</h3>
+        <p>We supply, install and support your entire office technology — from computers and printers to networking and ongoing maintenance.</p>
+        <button class="btn-primary" onclick="event.stopPropagation();showPage('services')">View Services →</button>
+      </div>
+    </div>
+    <div class="showcase-strip flip" onclick="showPage('shop');filterShop('Audio',null)" style="cursor:pointer">
+      <div class="showcase-img"><img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80" alt="Audio"></div>
+      <div class="showcase-content" style="background:#fff8f8">
+        <div class="section-tag">Audio</div>
+        <h3>JBL, Oraimo & Premium Sound</h3>
+        <p>Earbuds, headphones, and speakers from top brands. Experience music the way it was meant to be heard.</p>
+        <button class="btn-primary" onclick="event.stopPropagation();showPage('shop');filterShop('Audio',null)">Shop Audio →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- WHY US -->
+  <div style="background:var(--gray-50);padding:20px 0">
+    <div class="section">
+      <div class="section-header">
+        <div>
+          <div class="section-tag">Why Zacks</div>
+          <h2 class="section-title">Why Choose Us</h2>
+        </div>
+      </div>
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-icon"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div>
+          <div class="why-title">Genuine Products</div>
+          <div class="why-desc">Every item is sourced from verified suppliers. What you see is what you get — always authentic.</div>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><svg viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg></div>
+          <div class="why-title">WhatsApp 24/7</div>
+          <div class="why-desc">Message us any time. Our team responds quickly to all enquiries, orders, and support requests.</div>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><svg viewBox="0 0 24 24"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg></div>
+          <div class="why-title">Expert Advice</div>
+          <div class="why-desc">Our staff are ICT specialists who help you choose the right product for your exact needs and budget.</div>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><svg viewBox="0 0 24 24"><path d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg></div>
+          <div class="why-title">2 Convenient Branches</div>
+          <div class="why-desc">Visit us in Advanx Building CBD or Kamfinsa Shopping Centre, Greendale — whichever suits you.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BRANDS -->
+  <div class="section" style="padding-top:56px;padding-bottom:56px">
+    <div class="section-tag" style="text-align:center;margin-bottom:36px">Brands We Carry</div>
+    <div class="brands-row">
+      <div class="brand-name">JBL</div>
+      <div class="brand-name">HP</div>
+      <div class="brand-name">Dell</div>
+      <div class="brand-name">Samsung</div>
+      <div class="brand-name">Oraimo</div>
+      <div class="brand-name">Modio</div>
+      <div class="brand-name">Ugreen</div>
+      <div class="brand-name">WiWU</div>
+    </div>
+  </div>
+
+  <!-- TESTIMONIALS -->
+  <div style="background:var(--gray-50);padding:20px 0">
+    <div class="section">
+      <div class="section-header">
+        <div>
+          <div class="section-tag">Reviews</div>
+          <h2 class="section-title">Customer Reviews</h2>
+        </div>
+      </div>
+      <div class="testi-grid">
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <div class="testi-text">"Got my JBL earbuds from Zacks and they're absolutely amazing. Arrived fast and the price was unbeatable. Will definitely buy again!"</div>
+          <div class="testi-author"><div class="testi-av">TM</div><div><div class="testi-name">Tatenda M.</div><div class="testi-loc">Harare</div></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <div class="testi-text">"Bought a laptop and a printer for my office. Excellent service, they helped me pick exactly what I needed. Very professional team."</div>
+          <div class="testi-author"><div class="testi-av">FK</div><div><div class="testi-name">Farai K.</div><div class="testi-loc">Greendale, Harare</div></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <div class="testi-text">"WhatsApp response was super fast. Got my Oraimo powerbank delivered the same day. Zacks Electronics is legit — highly recommend!"</div>
+          <div class="testi-author"><div class="testi-av">CN</div><div><div class="testi-name">Chido N.</div><div class="testi-loc">Borrowdale, Harare</div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROMO CTA -->
+  <div class="promo-section">
+    <div class="section-tag" style="color:rgba(255,255,255,0.5);text-align:center;margin-bottom:18px">Easter Special Deals</div>
+    <h2>Shop Our Easter Specials Now</h2>
+    <p>Smartwatches, earbuds, chargers, powerbanks and more — all at special Easter prices. Don't miss out.</p>
+    <button class="btn-white" onclick="showPage('shop')">Browse All Deals →</button>
+  </div>
+
+</div><!-- /page-home -->
+
+
+<!-- ══════════════════ PAGE: SHOP ══════════════════ -->
+<div class="page" id="page-shop">
+  <div style="padding-top:100px;background:var(--navy);padding-bottom:56px;padding-left:40px;padding-right:40px">
+    <div style="max-width:1400px;margin:0 auto">
+      <div class="section-tag" style="color:#ff8080">All Products</div>
+      <h1 style="font-family:var(--serif);font-size:clamp(28px,4vw,48px);color:white;margin-bottom:14px;letter-spacing:-0.5px">The Zacks Store</h1>
+      <p style="font-size:15px;color:rgba(255,255,255,0.4);max-width:480px;line-height:1.7">Laptops, phones, audio, accessories, wearables and more — with genuine warranty and expert support.</p>
+    </div>
+  </div>
+  <div class="section" style="padding-top:52px">
+    <div class="cat-pills" id="shopPills">
+      <div class="cat-pill active" onclick="filterShop('all',this)">All Products</div>
+      <div class="cat-pill" onclick="filterShop('Laptops',this)">Laptops</div>
+      <div class="cat-pill" onclick="filterShop('Phones & Tablets',this)">Phones & Tablets</div>
+      <div class="cat-pill" onclick="filterShop('Audio',this)">Audio</div>
+      <div class="cat-pill" onclick="filterShop('Wearables',this)">Wearables</div>
+      <div class="cat-pill" onclick="filterShop('Accessories',this)">Accessories</div>
+    </div>
+    <div class="products-grid" id="shopGrid"></div>
+  </div>
+</div>
+
+<!-- ══════════════════ PAGE: SERVICES ══════════════════ -->
+<div class="page" id="page-services">
+  <div class="page-hero">
+    <div class="section-tag">What We Offer</div>
+    <h1>ICT Services That Deliver</h1>
+    <p>From repairs and data recovery to full business ICT setups — our team of professionals has you covered.</p>
+  </div>
+  <div class="section">
+    <div class="services-grid">
+      <div class="service-card" onclick="openWA('I need ICT repairs and support. Please assist.')">
+        <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg></div>
+        <div class="service-title">Computer Repairs</div>
+        <div class="service-desc">Screen replacements, hardware fixes, keyboard repairs, motherboard diagnostics and full service for laptops and desktops.</div>
+        <div class="service-cta">WhatsApp Us <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+      </div>
+      <div class="service-card" onclick="openWA('I need Networking and Cabling services for my office.')">
+        <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071c3.904-3.905 10.236-3.905 14.141 0M1.394 9.393c5.857-5.857 15.355-5.857 21.213 0"/></svg></div>
+        <div class="service-title">Networking & Cabling</div>
+        <div class="service-desc">LAN setup, structured cabling, WiFi installation, router configuration and complete office network solutions.</div>
+        <div class="service-cta">WhatsApp Us <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+      </div>
+      <div class="service-card" onclick="openWA('I need a Business ICT package. Please send me a quote.')">
+        <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg></div>
+        <div class="service-title">Business ICT Packages</div>
+        <div class="service-desc">Complete turnkey solutions for offices — supply, installation, staff training and ongoing ICT support.</div>
+        <div class="service-cta">Get a Quote <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+      </div>
+      <div class="service-card" onclick="openWA('I need Data Recovery services. Please advise.')">
+        <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4"/></svg></div>
+        <div class="service-title">Data Recovery</div>
+        <div class="service-desc">Professional recovery from failed hard drives, corrupted SSDs, formatted storage and accidental deletions.</div>
+        <div class="service-cta">WhatsApp Us <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+      </div>
+      <div class="service-card" onclick="window.location.href='mailto:sales@zackselectronics.co.zw?subject=Software Setup'">
+        <div class="service-icon"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+        <div class="service-title">Software & Licensing</div>
+        <div class="service-desc">Windows installation, Microsoft 365, antivirus setup, driver updates and genuine software licensing.</div>
+        <div class="service-cta">Email Us <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+      </div>
+      <div class="service-card" onclick="openWA('I need Virus Removal and PC Cleaning services.')">
+        <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M20.618 5.984A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg></div>
+        <div class="service-title">Virus Removal</div>
+        <div class="service-desc">Deep malware removal, spyware cleanup, performance optimization and physical hardware cleaning for all devices.</div>
+        <div class="service-cta">WhatsApp Us <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="promo-section" style="background:var(--navy)">
+    <div class="section-tag" style="color:#ff8080;text-align:center;margin-bottom:16px">Book a Service</div>
+    <h2 style="color:white">Need ICT Help Today?</h2>
+    <p style="color:rgba(255,255,255,0.4)">WhatsApp us right now and get a quick response from our technical team.</p>
+    <a href="https://wa.me/263775828787" target="_blank" class="btn-white">Chat on WhatsApp →</a>
+  </div>
+
+  <!-- FAQ -->
+  <div class="section">
+    <div style="text-align:center;margin-bottom:52px">
+      <div class="section-tag" style="text-align:center">FAQ</div>
+      <h2 class="section-title" style="text-align:center">Frequently Asked Questions</h2>
+    </div>
+    <div class="faq-wrap">
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Do you sell genuine products? <div class="faq-icon">+</div></div>
+        <div class="faq-a"><div class="faq-a-inner">Yes, 100%. All products at Zacks Electronics are sourced from verified, authorised suppliers. We stand behind the quality of everything we sell.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Where are your branches located? <div class="faq-icon">+</div></div>
+        <div class="faq-a"><div class="faq-a-inner">Branch 1 is at Shop No 2 Advanx Building, Corner First and George Silundika. Branch 2 is at Stand 307, Shop No 9 George Square, Kamfinsa Shopping Centre, Greendale, next to Pick and Pay.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Can I order online and get delivery? <div class="faq-icon">+</div></div>
+        <div class="faq-a"><div class="faq-a-inner">Yes! WhatsApp us your order and we'll arrange delivery. Message us at +263 775 828 787 or +263 778 200 090 to confirm availability and delivery options.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">What payment methods do you accept? <div class="faq-icon">+</div></div>
+        <div class="faq-a"><div class="faq-a-inner">We accept USD cash, EcoCash, ZiG, and bank transfers. Contact us on WhatsApp to confirm payment options for your specific order.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Do you offer bulk or business pricing? <div class="faq-icon">+</div></div>
+        <div class="faq-a"><div class="faq-a-inner">Absolutely. We offer competitive pricing for bulk orders and business ICT packages. Email us at sales@zackselectronics.co.zw or WhatsApp for a custom quote.</div></div>
+      </div>
+    </div>
+  </div>
+</div><!-- /page-services -->
+
+
+<!-- ══════════════════ PAGE: ABOUT ══════════════════ -->
+<div class="page" id="page-about">
+  <div class="page-hero">
+    <div class="section-tag">Our Story</div>
+    <h1>Built for Zimbabwe's<br>Tech Needs</h1>
+    <p>Zacks Electronics Zimbabwe is Harare's leading ICT distributor, with two branches and 11,000+ satisfied customers.</p>
+    <div class="about-hero-img">
+      <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=900&q=85" alt="Team">
+    </div>
+  </div>
+  <div class="section">
+    <div class="section-header">
+      <div><div class="section-tag">Our Values</div><h2 class="section-title">What Drives Us</h2></div>
+    </div>
+    <div class="about-values">
+      <div class="about-val"><div class="about-num">01</div><div class="about-val-title">Authenticity</div><div class="about-val-desc">We only stock genuine products. Every item we sell is exactly what we say it is — no counterfeits, no compromises.</div></div>
+      <div class="about-val"><div class="about-num">02</div><div class="about-val-title">Affordability</div><div class="about-val-desc">Premium tech shouldn't break the bank. We work hard to offer the best prices in Zimbabwe on every product we carry.</div></div>
+      <div class="about-val"><div class="about-num">03</div><div class="about-val-title">Service</div><div class="about-val-desc">From the moment you enquire to long after you buy, our team is here to help — 24/7 on WhatsApp, and in-store daily.</div></div>
+    </div>
+  </div>
+  <div style="background:var(--gray-50);padding:20px 0">
+    <div class="section">
+      <div class="section-header"><div><div class="section-tag">The Team</div><h2 class="section-title">Meet Our People</h2></div></div>
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="team-img"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80" alt=""></div>
+          <div class="team-body"><div class="team-name">Founder & Director</div><div class="team-role">Leadership</div><div class="team-bio">Over a decade of ICT industry experience driving Zacks Electronics to become Zimbabwe's leading tech distributor.</div></div>
+        </div>
+        <div class="team-card">
+          <div class="team-img"><img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80" alt=""></div>
+          <div class="team-body"><div class="team-name">Head of Sales</div><div class="team-role">Sales & Customer Care</div><div class="team-bio">Passionate about matching customers with the perfect product. Available on WhatsApp around the clock.</div></div>
+        </div>
+        <div class="team-card">
+          <div class="team-img"><img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=400&q=80" alt=""></div>
+          <div class="team-body"><div class="team-name">Lead Technician</div><div class="team-role">ICT Services</div><div class="team-bio">Certified in hardware repair, networking, and data recovery. Handles all technical service requests with speed and precision.</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="promo-section">
+    <h2>Ready to Shop or Get a Quote?</h2>
+    <p>Visit either of our Harare branches or message us on WhatsApp — we're ready to help.</p>
+    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+      <button class="btn-white" onclick="showPage('shop')">Shop Now →</button>
+      <a href="https://wa.me/263775828787" target="_blank" style="display:inline-flex;align-items:center;gap:8px;padding:13px 30px;background:rgba(255,255,255,0.12);color:white;border-radius:10px;font-size:15px;font-weight:800;border:1.5px solid rgba(255,255,255,0.25);transition:all 0.2s" onmouseover="this.style.background='rgba(255,255,255,0.2)'" onmouseout="this.style.background='rgba(255,255,255,0.12)'">WhatsApp Us</a>
+    </div>
+  </div>
+</div><!-- /page-about -->
+
+
+<!-- ══════════════════ PAGE: CONTACT ══════════════════ -->
+<div class="page" id="page-contact">
+  <div class="page-hero">
+    <div class="section-tag">Get In Touch</div>
+    <h1>We're Here to Help</h1>
+    <p>WhatsApp, email, or visit one of our two Harare branches. We're always ready to assist.</p>
+  </div>
+  <div class="section" style="padding-top:56px">
+    <div class="contact-grid">
+      <div>
+        <div class="contact-card">
+          <h3>Contact Zacks Electronics</h3>
+          <p>Reach us any way — we respond fast.</p>
+          <div class="contact-row">
+            <div class="contact-row-icon"><svg viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg></div>
+            <div><div class="contact-row-label">WhatsApp / Call</div><div class="contact-row-val"><a href="https://wa.me/263775828787">+263 775 828 787</a><br><a href="https://wa.me/263778200090">+263 778 200 090</a></div></div>
+          </div>
+          <div class="contact-row">
+            <div class="contact-row-icon"><svg viewBox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg></div>
+            <div><div class="contact-row-label">Email</div><div class="contact-row-val"><a href="mailto:sales@zackselectronics.co.zw">sales@zackselectronics.co.zw</a></div></div>
+          </div>
+          <div class="contact-row">
+            <div class="contact-row-icon"><svg viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a2 2 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" stroke-width="1.5"/></svg></div>
+            <div><div class="contact-row-label">Branch 1</div><div class="contact-row-val" style="font-size:13px;font-weight:500;color:rgba(255,255,255,0.55)">Shop No 2 Advanx Building, Cnr 1st & G Silundika</div></div>
+          </div>
+          <div class="contact-row">
+            <div class="contact-row-icon"><svg viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a2 2 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" stroke-width="1.5"/></svg></div>
+            <div><div class="contact-row-label">Branch 2</div><div class="contact-row-val" style="font-size:13px;font-weight:500;color:rgba(255,255,255,0.55)">Shop No 9 Kamfinsa Shopping Centre, Greendale</div></div>
+          </div>
+          <div class="contact-row">
+            <div class="contact-row-icon"><svg viewBox="0 0 24 24"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div>
+            <div><div class="contact-row-label">Hours</div><div class="contact-row-val">08:00 – 18:00 daily</div></div>
+          </div>
+        </div>
+        <div style="margin-top:20px;background:var(--gray-100);border-radius:16px;height:220px;display:flex;align-items:center;justify-content:center;border:1.5px solid var(--gray-200)">
+          <div style="text-align:center;color:var(--gray-400)">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--gray-300)" stroke-width="1.5" style="margin:0 auto 10px"><path d="M17.657 16.657L13.414 20.9a2 2 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            <div style="font-size:13px;font-weight:700;color:var(--gray-500)">Harare, Zimbabwe</div>
+            <a href="https://maps.google.com?q=Advanx+Building+Harare" target="_blank" style="display:inline-block;margin-top:10px;padding:7px 18px;background:var(--red);color:white;border-radius:8px;font-size:12px;font-weight:700">Open in Maps →</a>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form-wrap">
+        <h3>Send a Message</h3>
+        <p>We'll get back to you within a few hours.</p>
+        <div class="form-row-2">
+          <div class="form-group"><label class="form-label">Full Name</label><input class="form-input" id="ct-name" type="text" placeholder="Your name"></div>
+          <div class="form-group"><label class="form-label">Email</label><input class="form-input" id="ct-email" type="email" placeholder="your@email.com"></div>
+        </div>
+        <div class="form-group"><label class="form-label">Phone / WhatsApp</label><input class="form-input" id="ct-phone" type="tel" placeholder="+263 7X XXX XXXX"></div>
+        <div class="form-group"><label class="form-label">Subject</label><input class="form-input" id="ct-subject" type="text" placeholder="Product enquiry, quote, etc."></div>
+        <div class="form-group"><label class="form-label">Message</label><textarea class="form-input" id="ct-message" placeholder="Tell us what you need..."></textarea></div>
+        <button class="btn-submit" onclick="sendContact()">Send Message →</button>
+      </div>
+    </div>
+  </div>
+</div><!-- /page-contact -->
+
+
+<!-- ── FOOTER ── -->
+<footer class="footer" id="mainFooter">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="footer-logo">
+          <img src="zack.png" alt="Zacks Electronics" style="height:36px;object-fit:contain" onerror="this.style.display='none'">
+          <div class="footer-logo-name">Zacks Electronics ZW</div>
+        </div>
+        <div class="footer-desc">Zimbabwe's leading ICT distributor. Laptops, desktops, printers, phones, accessories and more — two branches in Harare.</div>
+        <div class="footer-social">
+          <a class="footer-social-btn" href="https://wa.me/263775828787" target="_blank">W</a>
+          <a class="footer-social-btn" href="mailto:sales@zackselectronics.co.zw">@</a>
+          <a class="footer-social-btn" href="https://www.facebook.com/ZacksElectronicsZim" target="_blank">f</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title">Shop</div>
+        <span onclick="showPage('shop');filterShop('Laptops',null)">Laptops</span>
+        <span onclick="showPage('shop');filterShop('Phones & Tablets',null)">Phones & Tablets</span>
+        <span onclick="showPage('shop');filterShop('Audio',null)">Audio</span>
+        <span onclick="showPage('shop');filterShop('Wearables',null)">Wearables</span>
+        <span onclick="showPage('shop');filterShop('Accessories',null)">Accessories</span>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title">Services</div>
+        <span onclick="showPage('services')">Computer Repairs</span>
+        <span onclick="showPage('services')">Networking</span>
+        <span onclick="showPage('services')">Data Recovery</span>
+        <span onclick="showPage('services')">Business Packages</span>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title">Company</div>
+        <span onclick="showPage('about')">About Us</span>
+        <span onclick="showPage('contact')">Contact</span>
+        <a href="https://www.zackselectronics.co.zw" target="_blank">Website</a>
+        <span onclick="openWA('What is your returns policy?')">Returns Policy</span>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title">Contact</div>
+        <a href="https://wa.me/263775828787">+263 775 828 787</a>
+        <a href="https://wa.me/263778200090">+263 778 200 090</a>
+        <a href="mailto:sales@zackselectronics.co.zw">sales@zackselectronics.co.zw</a>
+        <span style="color:rgba(255,255,255,0.2);font-size:12px;margin-top:6px">08:00 – 18:00 daily</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2025 Zacks Electronics Zimbabwe. All rights reserved.</div>
+      <div class="footer-legal">
+        <span onclick="openWA('I have a question about your privacy policy.')">Privacy Policy</span>
+        <span onclick="openWA('I have a question about your terms.')">Terms of Service</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ── WA FLOAT ── -->
+<div class="wa-float">
+  <a href="https://wa.me/263775828787" target="_blank">
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.096.539 4.065 1.481 5.782L.057 23.5l5.859-1.537A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.91 0-3.697-.513-5.232-1.403l-.374-.222-3.878 1.017 1.034-3.784-.243-.389A9.954 9.954 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+    <span>Chat with Us</span>
+  </a>
+</div>
+
+<!-- ── PRODUCT MODAL ── -->
+<div class="modal-overlay" id="productModal" onclick="handleModalClick(event)">
+  <div class="modal-box" id="modalBox">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div class="modal-grid" id="modalGrid"></div>
+  </div>
+</div>
+
+<!-- ── CART DRAWER ── -->
+<div class="cart-overlay" id="cartOverlay" onclick="closeCart()"></div>
+<div class="cart-drawer" id="cartDrawer">
+  <div class="cart-head">
+    <div class="cart-head-title">🛒 Your Cart</div>
+    <button class="cart-head-close" onclick="closeCart()">✕</button>
+  </div>
+  <div class="cart-body" id="cartBody"></div>
+  <div class="cart-foot" id="cartFoot" style="display:none">
+    <div class="cart-total"><span>Total</span><span id="cartTotal">$0</span></div>
+    <button class="btn-wa-order" onclick="orderWA()">
+      <svg width="18" height="18" fill="white" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.096.539 4.065 1.481 5.782L.057 23.5l5.859-1.537A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.91 0-3.697-.513-5.232-1.403l-.374-.222-3.878 1.017 1.034-3.784-.243-.389A9.954 9.954 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+      Order via WhatsApp
+    </button>
+    <button class="btn-cont" onclick="closeCart()">Continue Shopping</button>
+  </div>
+</div>
+
+<!-- ── SEARCH ── -->
+<div class="search-overlay" id="searchOv">
+  <div class="search-inner">
+    <div class="search-bar">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input type="text" class="search-field" id="searchField" placeholder="Search products…" oninput="doSearch(this.value)" onkeydown="if(event.key==='Escape')closeSearch()">
+      <span class="search-esc" onclick="closeSearch()">ESC to close</span>
+    </div>
+    <div class="search-res" id="searchRes"></div>
+  </div>
+</div>
+
+<script>
+// ── PRODUCTS ──
+const PRODUCTS = [
+  {id:1,name:'HP OmniBook 5 Flip 2-in-1',cat:'Laptops',price:950,oldPrice:null,stars:'★★★★★',reviews:24,
+   img:'https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=400&q=80',
+   desc:'Easter Special! Power, style and versatility in one sleek machine. Intel Core i7 150U 2/3, 16GB LPDDR5, 512GB SSD, Windows 11 Pro. Battery life up to 15 hours.',
+   specs:[['OS','Windows 11 Pro'],['Processor','Core i7 150U'],['Memory','16GB LPDDR5'],['Storage','512GB SSD'],['Battery','Up to 15hrs'],['Type','2-in-1 Flip']]},
+  {id:2,name:'JBL Tour Pro 3 Earbuds',cat:'Audio',price:350,oldPrice:null,stars:'★★★★★',reviews:41,
+   img:'https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=400&q=80',
+   desc:'Long-lasting performance, compact and travel-friendly. Spatial 360° audio, ANC 2.0, Hybrid Dual-Driver. Up to 11 hours play time. Available in stock.',
+   specs:[['Type','True Wireless'],['ANC','ANC 2.0'],['Battery','11hrs'],['Driver','Hybrid Dual'],['Audio','Spatial 360°'],['Case','Smart Display']]},
+  {id:3,name:'Modio SM05 LTE Smart Watch',cat:'Wearables',price:35,oldPrice:null,stars:'★★★★☆',reviews:17,
+   img:'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&q=80',
+   desc:'Easter Special Sale! LTE Smart Watch — insert a SIM card and stay connected. Wireless charging, 3 pairs strap. Make calls directly from your wrist.',
+   specs:[['Connectivity','LTE / SIM Card'],['Charging','Wireless'],['Straps','3 Pairs'],['Features','Calls, Fitness'],['Water Resist','Yes'],['Display','Round']]},
+  {id:4,name:'JBL Tune Buds ANC',cat:'Audio',price:90,oldPrice:null,stars:'★★★★★',reviews:33,
+   img:'https://images.unsplash.com/photo-1608156639585-b3a776adb50a?w=400&q=80',
+   desc:'Easter Special Sale! Pure Bass, Zero Noise. Active Noise Cancelling, crisp clear calls. 48hr total battery life with case. Perfect fit, all day comfort.',
+   specs:[['Type','True Wireless'],['ANC','Active Noise Cancel'],['Battery','48hrs total'],['Bass','Pure Bass'],['Calls','Clear calls'],['Fit','Ergonomic']]},
+  {id:5,name:'Ugreen Nexode 90W Car Charger',cat:'Accessories',price:60,oldPrice:null,stars:'★★★★☆',reviews:12,
+   img:'https://images.unsplash.com/photo-1625772299848-391b6a87d7b3?w=400&q=80',
+   desc:'Easter Special! Fast Car Charger with Retractable Cable. 90W output, Thermal Guard™ protection. Charge laptops and phones in the car. By Ugreen.',
+   specs:[['Power','90W'],['Cable','Retractable'],['Safety','Thermal Guard'],['Ports','Multiple'],['Compatible','Laptops+Phones'],['Brand','Ugreen']]},
+  {id:6,name:'WiWU Smart Tracking Gimbal Air',cat:'Accessories',price:120,oldPrice:null,stars:'★★★★★',reviews:9,
+   img:'https://images.unsplash.com/photo-1501854140801-50d01698950b?w=400&q=80',
+   desc:'Easter Special Sale! Smart Tracking Gimbal Air — 8 Gimbal Modes, Camera Movement is so easy. 8-hour battery, intelligent recognition, gesture control.',
+   specs:[['Modes','8 Gimbal Modes'],['Battery','8 Hours'],['Tracking','AI Intelligent'],['Control','Gesture'],['Brand','WiWU'],['Type','Phone Gimbal']]},
+  {id:7,name:'Oraimo PowerNova Q21 20000mAh',cat:'Accessories',price:25,oldPrice:null,stars:'★★★★☆',reviews:28,
+   img:'https://images.unsplash.com/photo-1609592806596-b86b4f8b7bbd?w=400&q=80',
+   desc:'Easter Special Sale! 20,000mAh Power Bank by Oraimo. Large capacity, multiple ports, LED indicator display. Keep all your devices powered up on the go.',
+   specs:[['Capacity','20,000mAh'],['Display','LED Indicator'],['Ports','Multiple USB'],['Brand','Oraimo'],['Model','PowerNova Q21'],['Type','Power Bank']]},
+  {id:8,name:'Dell Latitude Business Laptop',cat:'Laptops',price:680,oldPrice:750,stars:'★★★★☆',reviews:19,
+   img:'https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400&q=80',
+   desc:'Reliable business laptop from Dell. Ideal for office work, browsing, documents and light productivity tasks. Genuine warranty included.',
+   specs:[['Brand','Dell'],['Category','Business'],['OS','Windows 11'],['Type','Laptop'],['Warranty','Included'],['Use','Business']]},
+  {id:9,name:'Samsung Galaxy Tablet',cat:'Phones & Tablets',price:280,oldPrice:320,stars:'★★★★☆',reviews:15,
+   img:'https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=400&q=80',
+   desc:'Samsung Android tablet. Large display, excellent for media, work, school and entertainment. Multiple connectivity options.',
+   specs:[['Brand','Samsung'],['OS','Android'],['Type','Tablet'],['Display','Large'],['Connectivity','WiFi'],['Use','Media & Work']]},
+  {id:10,name:'HP LaserJet Printer',cat:'Accessories',price:220,oldPrice:260,stars:'★★★★☆',reviews:11,
+   img:'https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?w=400&q=80',
+   desc:'HP LaserJet for home and office. Fast, reliable printing. Compatible with Windows and Mac. Compact design for any workspace.',
+   specs:[['Brand','HP'],['Type','Laser Printer'],['Speed','Fast'],['OS','Win & Mac'],['Connectivity','USB/WiFi'],['Use','Home & Office']]},
+  {id:11,name:'Wireless Headphones',cat:'Audio',price:45,oldPrice:60,stars:'★★★★☆',reviews:22,
+   img:'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&q=80',
+   desc:'Over-ear wireless headphones with deep bass and long battery life. Foldable design, comfortable cushions, built-in microphone for calls.',
+   specs:[['Type','Over-Ear'],['Connection','Bluetooth'],['Battery','30hrs'],['Mic','Built-in'],['Foldable','Yes'],['Bass','Enhanced']]},
+  {id:12,name:'Android Smartphone',cat:'Phones & Tablets',price:150,oldPrice:180,stars:'★★★★☆',reviews:35,
+   img:'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400&q=80',
+   desc:'Solid Android smartphone with great camera, long battery life and smooth performance. Available in multiple storage options.',
+   specs:[['OS','Android'],['Camera','High-Res'],['Battery','Long Life'],['Display','Full HD'],['Storage','Multiple options'],['Network','4G']]},
+];
+
+// ── STATE ──
+let cart = [];
+
+// ── PAGE ROUTING ──
+function showPage(page, e) {
+  if(e) e.preventDefault();
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.nav-links a').forEach(a=>a.classList.remove('active'));
+  const pg = document.getElementById('page-'+page);
+  if(pg) pg.classList.add('active');
+  const nav = document.getElementById('nav-'+page);
+  if(nav) nav.classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+  if(page==='shop') renderShop('all');
+  if(page==='home') renderHome('all');
+}
+
+// ── RENDER ──
+const FB = 'https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400&q=80';
+function renderCard(p) {
+  const badge = p.oldPrice ? `<div class="product-card-badge">Save $${p.oldPrice-p.price}</div>` : '';
+  const old = p.oldPrice ? `<div class="product-card-old">$${p.oldPrice}</div>` : '';
+  return `<div class="product-card" onclick="openProductById(${p.id})">
+    <div class="product-card-img">
+      <img src="${p.img}" alt="${p.name}" loading="lazy" onerror="this.src='${FB}'">
+      ${badge}
+    </div>
+    <div class="product-card-body">
+      <div class="product-card-cat">${p.cat}</div>
+      <div class="product-card-name">${p.name}</div>
+      <div class="product-card-stars">${p.stars} <span style="color:var(--gray-400);font-size:11px">(${p.reviews})</span></div>
+      <div class="product-card-pricing">
+        <div class="product-card-price">$${p.price}</div>${old}
+      </div>
+      <div class="product-card-actions">
+        <button class="btn-add-cart" onclick="event.stopPropagation();addToCart(${p.id})">Add to Cart</button>
+        <button class="btn-wa-quick" onclick="event.stopPropagation();openWA('I would like to order: ${p.name} at $${p.price}. Please confirm availability.')" title="Order via WhatsApp">
+          <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.096.539 4.065 1.481 5.782L.057 23.5l5.859-1.537A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.91 0-3.697-.513-5.232-1.403l-.374-.222-3.878 1.017 1.034-3.784-.243-.389A9.954 9.954 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>`;
+}
+
+function renderHome(cat) {
+  const list = cat==='all' ? PRODUCTS.slice(0,8) : PRODUCTS.filter(p=>p.cat===cat).slice(0,8);
+  const el = document.getElementById('homeGrid');
+  if(el) el.innerHTML = list.map(renderCard).join('');
+}
+function renderShop(cat) {
+  const list = cat==='all' ? PRODUCTS : PRODUCTS.filter(p=>p.cat===cat);
+  const el = document.getElementById('shopGrid');
+  if(el) el.innerHTML = list.map(renderCard).join('');
+}
+function filterHome(cat, btn) {
+  document.querySelectorAll('#homePills .cat-pill').forEach(p=>p.classList.remove('active'));
+  if(btn) btn.classList.add('active');
+  renderHome(cat);
+}
+function filterShop(cat, btn) {
+  if(btn) { document.querySelectorAll('#shopPills .cat-pill').forEach(p=>p.classList.remove('active')); btn.classList.add('active'); }
+  renderShop(cat);
+}
+
+// ── MODAL ──
+function openProductById(id) { const p=PRODUCTS.find(x=>x.id===id); if(p) openModal(p); }
+function openModal(p) {
+  const specs = p.specs ? p.specs.map(s=>`<div class="modal-spec"><div class="modal-spec-label">${s[0]}</div><div class="modal-spec-val">${s[1]}</div></div>`).join('') : '';
+  document.getElementById('modalGrid').innerHTML = `
+    <div class="modal-img"><img src="${p.img}" alt="${p.name}" onerror="this.src='${FB}'"></div>
+    <div class="modal-body">
+      <div class="modal-cat">${p.cat}</div>
+      <h2 class="modal-name">${p.name}</h2>
+      <div class="modal-stars">${p.stars} <span style="color:var(--gray-400);font-size:11px">(${p.reviews} reviews)</span></div>
+      ${p.oldPrice?`<div class="modal-price-old">Was: $${p.oldPrice}</div>`:''}
+      <div class="modal-price">$${p.price}</div>
+      <div class="modal-desc">${p.desc}</div>
+      <div class="modal-specs">${specs}</div>
+      <div class="modal-actions">
+        <button class="btn-modal-buy" onclick="addToCart(${p.id});closeModal()">Add to Cart</button>
+        <button class="btn-modal-wa" onclick="openWA('I would like to order: ${p.name} at $${p.price}. Please confirm availability.')">
+          <svg width="16" height="16" fill="white" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.096.539 4.065 1.481 5.782L.057 23.5l5.859-1.537A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.91 0-3.697-.513-5.232-1.403l-.374-.222-3.878 1.017 1.034-3.784-.243-.389A9.954 9.954 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+          Order via WhatsApp
+        </button>
+      </div>
+    </div>`;
+  document.getElementById('productModal').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closeModal() { document.getElementById('productModal').classList.remove('open'); document.body.style.overflow=''; }
+function handleModalClick(e) { if(e.target===document.getElementById('productModal')) closeModal(); }
+
+// ── CART ──
+function addToCart(id) {
+  const p=PRODUCTS.find(x=>x.id===id); if(!p) return;
+  const ex=cart.find(c=>c.id===id);
+  if(ex) ex.qty++; else cart.push({...p,qty:1});
+  updateBadge(); showToast('Added: '+p.name);
+}
+function updateBadge() { document.getElementById('cartBadge').textContent=cart.reduce((s,c)=>s+c.qty,0); }
+function openCart() { renderCart(); document.getElementById('cartOverlay').classList.add('open'); document.getElementById('cartDrawer').classList.add('open'); document.body.style.overflow='hidden'; }
+function closeCart() { document.getElementById('cartOverlay').classList.remove('open'); document.getElementById('cartDrawer').classList.remove('open'); document.body.style.overflow=''; }
+function renderCart() {
+  const body=document.getElementById('cartBody'), foot=document.getElementById('cartFoot');
+  if(!cart.length) {
+    body.innerHTML=`<div class="cart-empty"><svg viewBox="0 0 24 24"><path d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" stroke-width="1.5"/></svg><div style="font-size:15px;font-weight:700;color:var(--gray-500);margin-bottom:6px">Your cart is empty</div><div style="font-size:13px">Browse products and add something!</div></div>`;
+    foot.style.display='none'; return;
+  }
+  body.innerHTML=cart.map(i=>`<div class="cart-item"><div class="cart-item-img"><img src="${i.img}" alt="${i.name}" onerror="this.src='${FB}'"></div><div style="flex:1"><div class="cart-item-name">${i.name}</div><div class="cart-item-price">$${(i.price*i.qty).toLocaleString()}</div><div class="cart-item-qty"><button class="qty-btn" onclick="chgQty(${i.id},-1)">−</button><span class="qty-val">${i.qty}</span><button class="qty-btn" onclick="chgQty(${i.id},1)">+</button><button class="remove-btn" onclick="remItem(${i.id})">Remove</button></div></div></div>`).join('');
+  document.getElementById('cartTotal').textContent='$'+cart.reduce((s,c)=>s+c.price*c.qty,0).toLocaleString();
+  foot.style.display='block';
+}
+function chgQty(id,d) { const i=cart.find(c=>c.id===id); if(!i) return; i.qty+=d; if(i.qty<=0) cart=cart.filter(c=>c.id!==id); updateBadge(); renderCart(); }
+function remItem(id) { cart=cart.filter(c=>c.id!==id); updateBadge(); renderCart(); }
+function orderWA() {
+  if(!cart.length) return;
+  const total=cart.reduce((s,c)=>s+c.price*c.qty,0);
+  let msg='Hello Zacks Electronics! I would like to place an order:\n\n';
+  cart.forEach(i=>{ msg+=`• ${i.name} x${i.qty} — $${(i.price*i.qty).toLocaleString()}\n`; });
+  msg+=`\n*Total: $${total.toLocaleString()}*\n\nPlease confirm availability and payment. Thank you!`;
+  openWA(msg);
+}
+
+// ── SEARCH ──
+function openSearch() { document.getElementById('searchOv').classList.add('open'); document.getElementById('searchField').focus(); document.body.style.overflow='hidden'; doSearch(''); }
+function closeSearch() { document.getElementById('searchOv').classList.remove('open'); document.body.style.overflow=''; }
+function doSearch(q) {
+  const res=document.getElementById('searchRes');
+  if(!q.trim()) { res.innerHTML='<div class="search-none">Start typing to search…</div>'; return; }
+  const r=PRODUCTS.filter(p=>p.name.toLowerCase().includes(q.toLowerCase())||p.cat.toLowerCase().includes(q.toLowerCase())||p.desc.toLowerCase().includes(q.toLowerCase())).slice(0,9);
+  if(!r.length) { res.innerHTML=`<div class="search-none">No results for "<strong>${q}</strong>"</div>`; return; }
+  res.innerHTML=r.map(p=>`<div class="search-res-item" onclick="closeSearch();openProductById(${p.id})"><div class="search-res-img"><img src="${p.img}" alt="${p.name}" onerror="this.src='${FB}'"></div><div><div class="search-res-name">${p.name}</div><div class="search-res-cat">${p.cat}</div><div class="search-res-price">$${p.price}</div></div></div>`).join('');
+}
+
+// ── FAQ ──
+function toggleFaq(el) {
+  const item=el.closest('.faq-item'), open=item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+  if(!open) item.classList.add('open');
+}
+
+// ── CONTACT ──
+function sendContact() {
+  const name=document.getElementById('ct-name').value.trim();
+  const email=document.getElementById('ct-email').value.trim();
+  const subject=document.getElementById('ct-subject').value.trim();
+  const message=document.getElementById('ct-message').value.trim();
+  if(!name||!message) { showToast('Please fill in your name and message'); return; }
+  window.location.href=`mailto:sales@zackselectronics.co.zw?subject=${encodeURIComponent(subject||'Enquiry from '+name)}&body=${encodeURIComponent('Name: '+name+'\nEmail: '+email+'\n\n'+message)}`;
+  showToast('Opening email client…');
+}
+
+// ── UTILS ──
+function openWA(msg) { window.open('https://wa.me/263775828787?text='+encodeURIComponent(msg),'_blank'); }
+function showToast(msg) { const t=document.getElementById('toast'); t.textContent=msg; t.classList.add('show'); setTimeout(()=>t.classList.remove('show'),2800); }
+function openMob() { document.getElementById('mobMenu').classList.add('open'); document.body.style.overflow='hidden'; }
+function closeMob() { document.getElementById('mobMenu').classList.remove('open'); document.body.style.overflow=''; }
+document.addEventListener('keydown',e=>{ if(e.key==='Escape'){ closeSearch(); closeModal(); } });
+window.addEventListener('scroll',()=>{ document.getElementById('mainNav').classList.toggle('scrolled',window.scrollY>20); });
+
+// ── INIT ──
+renderHome('all');
+renderShop('all');
+</script>
+</body>
+</html>
